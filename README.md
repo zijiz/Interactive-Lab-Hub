@@ -15,8 +15,4 @@ Please place links here to the README.md's for each of your labs here:
 
 [Lab 6. Little Interactions Everywhere](Lab%206/)
 
-[Final Project Concept — Count My Shots](Final%20Project%20Concept/README.md)
-
-
-
 [Final Project — D-Light: A Sunflower Powered by Your Sunlight](Final%20Project/D-Light/README.md)
