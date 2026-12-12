@@ -2,7 +2,7 @@
 
 **Course:** Interactive Device Design — Fall 2026
 
-**Team:** Jiesen Huang, Serena Tsai, Yuge Xu, Youzhu Jin, Zijii Zhang, and Terence Zhang
+**Team:** Jiesen Huang, Serena Tsai, Yuge Xu, Youzhu Jin, Ziji Zhang, and Terence Zhang
 
 **Project Description:** D-Light is an interactive sunflower that responds to the sunlight its user collects throughout the day. By combining a wearable light-sensing badge with an expressive robotic sunflower, D-Light transforms everyday light exposure into a tangible and playful experience.
 
